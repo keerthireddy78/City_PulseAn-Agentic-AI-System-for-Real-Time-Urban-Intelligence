@@ -1,0 +1,3 @@
+snscrape
+firebase-admin
+requests
